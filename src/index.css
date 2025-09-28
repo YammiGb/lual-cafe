@@ -2,14 +2,32 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Ramen Yard Custom Styles */
-/* Minimal helpers for ramen palette when needed outside tailwind tokens */
-.bg-ramen-cream { background-color: #FFF3E0; }
-.bg-ramen-beige { background-color: #F7E7CE; }
-.text-ramen-red { color: #D7263D; }
-.text-ramen-dark { color: #0B0A0A; }
-.border-ramen-sesame { border-color: #D1C7B7; }
-.ring-ramen-gold { --tw-ring-color: #E0A106; }
+/* Lua'l Cafe Custom Styles */
+/* Custom helpers for Lua'l Cafe branding */
+.bg-lual-off-white { background-color: #FEFCF8; }
+.bg-lual-warm-white { background-color: #FDF9F3; }
+.bg-lual-cream { background-color: #F5F1E8; }
+.text-lual-green { color: #22713D; }
+.text-lual-green-dark { color: #1A5A2E; }
+.border-lual-sage { border-color: #8FA68E; }
+.ring-lual-green { --tw-ring-color: #22713D; }
+
+/* Custom font classes */
+.font-lual-brand {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.font-lual-subtitle {
+  font-family: 'Crimson Text', serif;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.font-lual-body {
+  font-family: 'Inter', system-ui, sans-serif;
+}
 
 /* Hide scrollbar for mobile nav */
 .scrollbar-hide {

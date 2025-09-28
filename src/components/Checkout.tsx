@@ -99,7 +99,7 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
     `.trim();
 
     const encodedMessage = encodeURIComponent(orderDetails);
-    const messengerUrl = `https://m.me/61579693577478?text=${encodedMessage}`;
+    const messengerUrl = `https://m.me/61576888161537?text=${encodedMessage}`;
     
     window.open(messengerUrl, '_blank');
     
@@ -116,72 +116,72 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
         <div className="flex items-center mb-8">
           <button
             onClick={onBack}
-            className="flex items-center space-x-2 text-gray-600 hover:text-black transition-colors duration-200"
+            className="flex items-center space-x-2 text-lual-sage hover:text-lual-green-dark transition-colors duration-200 font-lual-body"
           >
             <ArrowLeft className="h-5 w-5" />
             <span>Back to Cart</span>
           </button>
-          <h1 className="text-3xl font-noto font-semibold text-black ml-8">Order Details</h1>
+          <h1 className="text-4xl font-lual-brand text-lual-green-dark ml-8">Order Details</h1>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Order Summary */}
-          <div className="bg-white rounded-xl shadow-sm p-6">
-            <h2 className="text-2xl font-noto font-medium text-black mb-6">Order Summary</h2>
+          <div className="bg-lual-off-white rounded-2xl shadow-sm p-6 border border-lual-sage/20">
+            <h2 className="text-2xl font-lual-body font-medium text-lual-green-dark mb-6">Order Summary</h2>
             
             <div className="space-y-4 mb-6">
               {cartItems.map((item) => (
-                <div key={item.id} className="flex items-center justify-between py-2 border-b border-red-100">
+                <div key={item.id} className="flex items-center justify-between py-3 border-b border-lual-sage/20">
                   <div>
-                    <h4 className="font-medium text-black">{item.name}</h4>
+                    <h4 className="font-lual-body font-medium text-lual-green-dark">{item.name}</h4>
                     {item.selectedVariation && (
-                      <p className="text-sm text-gray-600">Size: {item.selectedVariation.name}</p>
+                      <p className="text-sm text-lual-sage font-lual-body">Size: {item.selectedVariation.name}</p>
                     )}
                     {item.selectedAddOns && item.selectedAddOns.length > 0 && (
-                      <p className="text-sm text-gray-600">
+                      <p className="text-sm text-lual-sage font-lual-body">
                         Add-ons: {item.selectedAddOns.map(addOn => addOn.name).join(', ')}
                       </p>
                     )}
-                    <p className="text-sm text-gray-600">₱{item.totalPrice} x {item.quantity}</p>
+                    <p className="text-sm text-lual-sage font-lual-body">₱{item.totalPrice} x {item.quantity}</p>
                   </div>
-                  <span className="font-semibold text-black">₱{item.totalPrice * item.quantity}</span>
+                  <span className="font-lual-body font-semibold text-lual-green">₱{item.totalPrice * item.quantity}</span>
                 </div>
               ))}
             </div>
             
-            <div className="border-t border-red-200 pt-4">
-              <div className="flex items-center justify-between text-2xl font-noto font-semibold text-black">
+            <div className="border-t border-lual-sage/20 pt-4">
+              <div className="flex items-center justify-between text-2xl font-lual-body font-semibold text-lual-green-dark">
                 <span>Total:</span>
-                <span>₱{totalPrice}</span>
+                <span className="text-lual-green">₱{totalPrice}</span>
               </div>
             </div>
           </div>
 
           {/* Customer Details Form */}
-          <div className="bg-white rounded-xl shadow-sm p-6">
-            <h2 className="text-2xl font-noto font-medium text-black mb-6">Customer Information</h2>
+          <div className="bg-lual-off-white rounded-2xl shadow-sm p-6 border border-lual-sage/20">
+            <h2 className="text-2xl font-lual-body font-medium text-lual-green-dark mb-6">Customer Information</h2>
             
             <form className="space-y-6">
               {/* Customer Information */}
               <div>
-                <label className="block text-sm font-medium text-black mb-2">Full Name *</label>
+                <label className="block text-sm font-lual-body font-medium text-lual-green-dark mb-2">Full Name *</label>
                 <input
                   type="text"
                   value={customerName}
                   onChange={(e) => setCustomerName(e.target.value)}
-                  className="w-full px-4 py-3 border border-red-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-lual-sage/30 rounded-lg focus:ring-2 focus:ring-lual-green focus:border-transparent transition-all duration-200 font-lual-body"
                   placeholder="Enter your full name"
                   required
                 />
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-black mb-2">Contact Number *</label>
+                <label className="block text-sm font-lual-body font-medium text-lual-green-dark mb-2">Contact Number *</label>
                 <input
                   type="tel"
                   value={contactNumber}
                   onChange={(e) => setContactNumber(e.target.value)}
-                  className="w-full px-4 py-3 border border-red-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-transparent transition-all duration-200"
+                  className="w-full px-4 py-3 border border-lual-sage/30 rounded-lg focus:ring-2 focus:ring-lual-green focus:border-transparent transition-all duration-200 font-lual-body"
                   placeholder="09XX XXX XXXX"
                   required
                 />
@@ -189,7 +189,7 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
 
               {/* Service Type */}
               <div>
-                <label className="block text-sm font-medium text-black mb-3">Service Type *</label>
+                <label className="block text-sm font-lual-body font-medium text-lual-green-dark mb-3">Service Type *</label>
                 <div className="grid grid-cols-3 gap-3">
                   {[
                     { value: 'dine-in', label: 'Dine In', icon: '🪑' },
@@ -202,12 +202,12 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
                       onClick={() => setServiceType(option.value as ServiceType)}
                       className={`p-4 rounded-lg border-2 transition-all duration-200 ${
                         serviceType === option.value
-                          ? 'border-red-600 bg-red-600 text-white'
-                          : 'border-red-300 bg-white text-gray-700 hover:border-red-400'
+                          ? 'border-lual-green bg-lual-green text-white'
+                          : 'border-lual-sage/30 bg-lual-off-white text-lual-sage hover:border-lual-green hover:bg-lual-cream'
                       }`}
                     >
                       <div className="text-2xl mb-1">{option.icon}</div>
-                      <div className="text-sm font-medium">{option.label}</div>
+                      <div className="text-sm font-lual-body font-medium">{option.label}</div>
                     </button>
                   ))}
                 </div>
@@ -337,10 +337,10 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
               <button
                 onClick={handleProceedToPayment}
                 disabled={!isDetailsValid}
-                className={`w-full py-4 rounded-xl font-medium text-lg transition-all duration-200 transform ${
+                className={`w-full py-4 rounded-xl font-lual-body font-medium text-lg transition-all duration-200 transform ${
                   isDetailsValid
-                    ? 'bg-red-600 text-white hover:bg-red-700 hover:scale-[1.02]'
-                    : 'bg-gray-300 text-gray-500 cursor-not-allowed'
+                    ? 'bg-gradient-to-r from-lual-green to-lual-green-dark text-white hover:from-lual-green-dark hover:to-lual-forest hover:scale-[1.02] shadow-lg hover:shadow-xl'
+                    : 'bg-lual-sage/20 text-lual-sage cursor-not-allowed'
                 }`}
               >
                 Proceed to Payment
@@ -358,18 +358,18 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
       <div className="flex items-center mb-8">
         <button
           onClick={() => setStep('details')}
-          className="flex items-center space-x-2 text-gray-600 hover:text-black transition-colors duration-200"
+          className="flex items-center space-x-2 text-lual-sage hover:text-lual-green-dark transition-colors duration-200 font-lual-body"
         >
           <ArrowLeft className="h-5 w-5" />
           <span>Back to Details</span>
         </button>
-        <h1 className="text-3xl font-noto font-semibold text-black ml-8">Payment</h1>
+        <h1 className="text-4xl font-lual-brand text-lual-green-dark ml-8">Payment</h1>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
         {/* Payment Method Selection */}
-        <div className="bg-white rounded-xl shadow-sm p-6">
-          <h2 className="text-2xl font-noto font-medium text-black mb-6">Choose Payment Method</h2>
+        <div className="bg-lual-off-white rounded-2xl shadow-sm p-6 border border-lual-sage/20">
+          <h2 className="text-2xl font-lual-body font-medium text-lual-green-dark mb-6">Choose Payment Method</h2>
           
           <div className="grid grid-cols-1 gap-4 mb-6">
             {paymentMethods.map((method) => (
@@ -379,61 +379,61 @@ Please confirm this order to proceed. Thank you for choosing ClickEats! 🥟
                 onClick={() => setPaymentMethod(method.id as PaymentMethod)}
                 className={`p-4 rounded-lg border-2 transition-all duration-200 flex items-center space-x-3 ${
                   paymentMethod === method.id
-                    ? 'border-red-600 bg-red-600 text-white'
-                    : 'border-red-300 bg-white text-gray-700 hover:border-red-400'
+                    ? 'border-lual-green bg-lual-green text-white'
+                    : 'border-lual-sage/30 bg-lual-off-white text-lual-sage hover:border-lual-green hover:bg-lual-cream'
                 }`}
               >
                 <span className="text-2xl">💳</span>
-                <span className="font-medium">{method.name}</span>
+                <span className="font-lual-body font-medium">{method.name}</span>
               </button>
             ))}
           </div>
 
           {/* Payment Details with QR Code */}
           {selectedPaymentMethod && (
-            <div className="bg-red-50 rounded-lg p-6 mb-6">
-              <h3 className="font-medium text-black mb-4">Payment Details</h3>
+            <div className="bg-lual-mint/20 rounded-lg p-6 mb-6 border border-lual-sage/20">
+              <h3 className="font-lual-body font-medium text-lual-green-dark mb-4">Payment Details</h3>
               <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
                 <div className="flex-1">
-                  <p className="text-sm text-gray-600 mb-1">{selectedPaymentMethod.name}</p>
-                  <p className="font-mono text-black font-medium">{selectedPaymentMethod.account_number}</p>
-                  <p className="text-sm text-gray-600 mb-3">Account Name: {selectedPaymentMethod.account_name}</p>
-                  <p className="text-xl font-semibold text-black">Amount: ₱{totalPrice}</p>
+                  <p className="text-sm text-lual-sage mb-1 font-lual-body">{selectedPaymentMethod.name}</p>
+                  <p className="font-mono text-lual-green-dark font-medium">{selectedPaymentMethod.account_number}</p>
+                  <p className="text-sm text-lual-sage mb-3 font-lual-body">Account Name: {selectedPaymentMethod.account_name}</p>
+                  <p className="text-xl font-lual-body font-semibold text-lual-green">Amount: ₱{totalPrice}</p>
                 </div>
                 <div className="flex-shrink-0">
                   <img 
                     src={selectedPaymentMethod.qr_code_url} 
                     alt={`${selectedPaymentMethod.name} QR Code`}
-                    className="w-32 h-32 rounded-lg border-2 border-red-300 shadow-sm"
+                    className="w-32 h-32 rounded-lg border-2 border-lual-sage/30 shadow-sm"
                     onError={(e) => {
                       e.currentTarget.src = 'https://images.pexels.com/photos/8867482/pexels-photo-8867482.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop';
                     }}
                   />
-                  <p className="text-xs text-gray-500 text-center mt-2">Scan to pay</p>
+                  <p className="text-xs text-lual-sage text-center mt-2 font-lual-body">Scan to pay</p>
                 </div>
               </div>
             </div>
           )}
 
           {/* Reference Number */}
-          <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-4">
-            <h4 className="font-medium text-black mb-2">📸 Payment Proof Required</h4>
-            <p className="text-sm text-gray-700">
+          <div className="bg-lual-cream border border-lual-sage/30 rounded-lg p-4">
+            <h4 className="font-lual-body font-medium text-lual-green-dark mb-2">📸 Payment Proof Required</h4>
+            <p className="text-sm text-lual-sage font-lual-body">
               After making your payment, please take a screenshot of your payment receipt and attach it when you send your order via Messenger. This helps us verify and process your order quickly.
             </p>
           </div>
         </div>
 
         {/* Order Summary */}
-        <div className="bg-white rounded-xl shadow-sm p-6">
-          <h2 className="text-2xl font-noto font-medium text-black mb-6">Final Order Summary</h2>
+        <div className="bg-lual-off-white rounded-2xl shadow-sm p-6 border border-lual-sage/20">
+          <h2 className="text-2xl font-lual-body font-medium text-lual-green-dark mb-6">Final Order Summary</h2>
           
           <div className="space-y-4 mb-6">
-            <div className="bg-red-50 rounded-lg p-4">
-              <h4 className="font-medium text-black mb-2">Customer Details</h4>
-              <p className="text-sm text-gray-600">Name: {customerName}</p>
-              <p className="text-sm text-gray-600">Contact: {contactNumber}</p>
-              <p className="text-sm text-gray-600">Service: {serviceType.charAt(0).toUpperCase() + serviceType.slice(1)}</p>
+            <div className="bg-lual-mint/20 rounded-lg p-4 border border-lual-sage/20">
+              <h4 className="font-lual-body font-medium text-lual-green-dark mb-2">Customer Details</h4>
+              <p className="text-sm text-lual-sage font-lual-body">Name: {customerName}</p>
+              <p className="text-sm text-lual-sage font-lual-body">Contact: {contactNumber}</p>
+              <p className="text-sm text-lual-sage font-lual-body">Service: {serviceType.charAt(0).toUpperCase() + serviceType.slice(1)}</p>
               {serviceType === 'delivery' && (
                 <>
                   <p className="text-sm text-gray-600">Address: {address}</p>

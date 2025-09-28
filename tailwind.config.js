@@ -4,19 +4,23 @@ export default {
   theme: {
     extend: {
       colors: {
-        ramen: {
-          red: '#D7263D',
-          dark: '#0B0A0A',
-          charcoal: '#111113',
-          cream: '#FFF3E0',
-          beige: '#F7E7CE',
-          gold: '#E0A106',
-          sesame: '#D1C7B7',
-          seaweed: '#1F2937',
-          kimchi: '#B81D24'
+        lual: {
+          green: '#22713D',
+          'green-light': '#2D8F4F',
+          'green-dark': '#1A5A2E',
+          'green-accent': '#34A853',
+          'off-white': '#FEFCF8',
+          'warm-white': '#FDF9F3',
+          'cream': '#F5F1E8',
+          'sage': '#8FA68E',
+          'forest': '#1B3B2A',
+          'mint': '#A8D5BA'
         }
       },
       fontFamily: {
+        'lual-brand': ['Playfair Display', 'serif'],
+        'lual-subtitle': ['Crimson Text', 'serif'],
+        'lual-body': ['Inter', 'system-ui', 'sans-serif'],
         'pretendard': ['Pretendard', 'system-ui', 'sans-serif'],
         'noto-kr': ['Noto Serif KR', 'serif']
       },
